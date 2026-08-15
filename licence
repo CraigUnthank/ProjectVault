@@ -1,0 +1,33 @@
+# Licence notice
+
+## Scaffold authorship
+
+This vault structure, operating framework, governance files, templates, and onboarding documentation (the **Scaffold**) were created by:
+
+**Craig Unthank**  
+Email: craig@integratedsteel.com
+
+## Licence only — no IP transfer
+
+The Scaffold is made available **under licence only**.
+
+- **No ownership, copyright, or other intellectual property rights** in the Scaffold are transferred by access, copy, use, or adaptation.
+- All rights not expressly granted remain with **Craig Unthank**.
+- You may use and adapt the Scaffold for your own internal project-delivery knowledge base, subject to retaining this notice and attribution.
+- You may not re-publish, resell, sublicense, or distribute the Scaffold (or a substantially similar framework derived from it) as a product or template pack without prior written permission from Craig Unthank (craig@integratedsteel.com).
+- Permission to use does not imply endorsement.
+
+### Required attribution
+
+Retain a clear notice, for example:
+
+> Project Management Wiki Vault scaffold © Craig Unthank (craig@integratedsteel.com). Used under licence only. No ownership or IP rights transferred.
+
+### Not covered by this licence
+
+- Project, client, commercial, or personal **content** you (or your organisation) add under `raw/`, `wiki/`, `my-notes/`, `inbox/`, or similar remains your (or your client’s) material and is subject to your confidentiality and contractual obligations.
+- Third-party tools (e.g. Obsidian) are under their own licences.
+
+### Contact
+
+For commercial redistribution rights, dual-licensing, or written grants beyond internal use: craig@integratedsteel.com
